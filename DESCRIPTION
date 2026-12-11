@@ -1,12 +1,12 @@
 Package: fredverse
-Title: What the Package Does (One Line, Title Case)
+Title: A package of functions that are helpful in my universe
 Version: 0.0.0.9000
 Authors@R: 
     person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+Description: This is a collection of functions that I use on a somewhat regular basis
 License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
     license
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Suggests: 
